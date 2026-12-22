@@ -7,6 +7,17 @@
 <meta name="description" content="Jatorkide Boleibol Kirol Kluba, club de voleibol de Vitoria-Gasteiz.">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+header img{animation:entra .9s ease-out both}
+header h1,header p,header .boton{animation:sube .8s .3s ease-out both}
+@keyframes entra{from{opacity:0;transform:scale(.6) rotate(-12deg)}}
+@keyframes sube{from{opacity:0;transform:translateY(25px)}}
+.accesos{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;max-width:46rem;margin:auto;padding:2.5rem 1.2rem}
+.accesos a{background:var(--negro);color:#fff;text-decoration:none;padding:1.2rem;border-radius:10px;border-bottom:6px solid var(--morado);transition:.2s}
+.accesos a:hover,.accesos a:active{background:var(--morado);border-color:var(--gris);transform:translateY(-4px)}
+.accesos b{display:block;font:italic 800 1.6rem 'Barlow Condensed',Impact,sans-serif}
+@media(prefers-reduced-motion:reduce){header *{animation:none!important}.accesos a{transition:none}}
+</style>
 </head>
 <body>
 <nav><a href="index.html" aria-current="page">Inicio</a><a href="historia.html">El club</a><a href="equipos.html">Equipos</a><a href="noticias.html">Noticias</a><a href="inscripciones.html">Inscripciones</a><a href="patrocinadores.html">Patrocinadores</a><a href="contacto.html">Contacto</a></nav>
@@ -15,7 +26,7 @@
   <h1>Jatorkide</h1>
   <p>Voleibol en Vitoria-Gasteiz</p>
   <a class="boton" href="inscripciones.html">Quiero apuntarme</a>
-</header><main><section class="cta"><h2>¿Quieres colaborar?</h2><a class="boton" href="mailto:informacion@jatorkide.es?subject=Patrocinio">Quiero colaborar</a></section></main>
+</header><main><div class="accesos"><a href="historia.html"><b>El club</b>Quiénes somos</a><a href="equipos.html"><b>Equipos</b>Nuestras categorías</a><a href="noticias.html"><b>Noticias</b>Cómo va el club</a><a href="inscripciones.html"><b>Inscripciones</b>Ven a jugar</a><a href="patrocinadores.html"><b>Patrocinadores</b>Quién nos apoya</a><a href="contacto.html"><b>Contacto</b>Escríbenos</a></div><section class="cta"><h2>¿Quieres colaborar?</h2><a class="boton" href="mailto:informacion@jatorkide.es?subject=Patrocinio">Quiero colaborar</a></section></main>
 <footer>Jatorkide Boleibol Kirol Kluba</footer>
 </body>
 </html>
