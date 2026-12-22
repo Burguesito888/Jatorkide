@@ -23,3 +23,13 @@ body{display:flex;flex-direction:column;min-height:100vh}main{flex:1}
 .banda h1{font-size:clamp(2.6rem,11vw,5rem)}
 section{border:0}section p{margin-bottom:.8rem}
 .cta{text-align:center;border-top:2px solid var(--gris)}
+nav{z-index:10}
+.banda{border-bottom:6px solid var(--gris)}
+.banda h1{animation:aparece .7s ease-out both}
+main section:not(.cta){background:#f4f3f6;border-radius:10px;border-bottom:6px solid var(--morado);width:calc(100% - 2rem);padding:1.8rem 1.4rem;margin:1.5rem auto;animation:aparece .7s ease-out both}
+.boton{transition:transform .2s}.boton:hover{transform:translateY(-4px)}
+.logos>*{background:#fff;border-radius:10px;padding:.8rem;color:var(--morado);font-weight:600;transition:transform .2s}
+.logos a:hover{transform:translateY(-4px)}
+.pasos{padding-left:1.2rem;margin-bottom:1rem}
+@keyframes aparece{from{opacity:0;transform:translateY(20px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
